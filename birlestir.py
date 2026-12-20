@@ -1,13 +1,24 @@
 import urllib.request, re
 
 urls = [
-    "https://githubusercontent.com" + "eakcabag/canli-tv/main/paket.m3u",
-    "https://githubusercontent.com" + "kimbumuratyavuz/capcanli/main/spqr.m3u",
-    "https://githubusercontent.com" + "batuhansabri55/AkcagozTV_Canli/main/tr.m3u"
+    "https://raw.githubusercontent.com/eakcabag/canli-tv/main/paket.m3u",
+    "https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/main/spqr.m3u",
+    "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Canli/main/tr.m3u"
 ]
 
-spor = ["spor", "sport", "bein", "b**n", "tabii", "tabi", "exxen", "smart", "tivibu", "eurosport", "cbc", "idman", "fb tv", "fbtv", "nba", "nhl", "ufc", "tjk", "real madrid", "mac saati", "sky sport", "bt sport", "eleven sport", "fox sport"]
-haric = ["haber", "ekonomi", "ntv", "cnn", "halk", "sozcu", "tele 1", "tgrt", "tv100", "ulke", "bloomberg", "cnbc", "a para", "ekoturk", "tbmm", "meclis", "tvnet", "krt", "24 tv", "sinema", "cinema", "belgesel", "muzik", "cocuk", "dance", "slow", "akustik"]
+spor = [
+    "spor", "sport", "bein", "b**n", "tabii", "tabi", "exxen",
+    "smart", "tivibu", "eurosport", "cbc", "idman", "fb tv", "fbtv",
+    "nba", "nhl", "ufc", "tjk", "real madrid", "mac saati", "sky sport",
+    "bt sport", "eleven sport", "fox sport"
+]
+
+haric = [
+    "haber", "ekonomi", "ntv", "cnn", "halk", "sozcu", "tele 1", "tgrt",
+    "tv100", "ulke", "bloomberg", "cnbc", "a para", "ekoturk", "tbmm",
+    "meclis", "tvnet", "krt", "24 tv", "sinema", "cinema", "belgesel",
+    "muzik", "cocuk", "dance", "slow", "akustik"
+]
 
 cikti = ["#EXTM3U"]
 gorulen = set()
@@ -32,7 +43,7 @@ for url in urls:
                     metin = (bilgi + " " + link).lower()
                     if any(k in metin for k in spor) and not any(h in metin for h in haric) and link not in gorulen:
                         gorulen.add(link)
-                        bilgi_temiz = re.sub(r'group-title="[^"]*"', 'group-title="⚽ SPOR KANALLARI"', bilgi)
+                        bilgi_temiz = re.sub('rgroup-title="[^"]*"', 'group-title="⚽ SPOR KANALLARI"', bilgi)
                         cikti.append(bilgi_temiz)
                         cikti.extend(ekstra)
                         cikti.append(link)
