@@ -21,7 +21,7 @@ haric = [
     "cay", "manisa", "guneydogu", "kanal 32", "urfa", "kocaeli", "line tv",
     "metropol", "oncu", "kayseri", "tv 52", "tv52", "brt", "diyar", "dost",
     "sercem", "thaqalayn", "al-zahra", "trt 1", "trt1", "atv", "tv8", "tv 8",
-    "movie", "box office", "boxoffice", "gurme", " iz", "b n iz", "h&e", "sine tb", "disney", "tabii tv"
+    "movie", "box office", "boxoffice", "gurme", " iz", "b n iz", "h&e", "sine tb", "disney", "tabii tv", "series"
 ]
 
 def temizle(t):
@@ -29,12 +29,12 @@ def temizle(t):
         t = t.replace(a, b)
     return t.lower()
 
-cikti = ["#EXMT3U"]
+cikti = ["#EXTM3U"]
 gorulen = set()
 
 for url, ozel_filtre in urls:
     try:
-        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        req = urllib.request.Request(url, heders={'User-Agent': 'Mozilla/5.0'})
         satirlar = [s.strip() for s in urllib.request.urlopen(req, timeout=15).read().decode("utf-8", errors="ignore").splitlines() if s.strip()]
         sayac = 0
         i = 0
