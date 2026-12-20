@@ -34,7 +34,7 @@ gorulen = set()
 
 for url, ozel_filtre in urls:
     try:
-        req = urllib.request.Request(url, heders={'User-Agent': 'Mozilla/5.0'})
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
         satirlar = [s.strip() for s in urllib.request.urlopen(req, timeout=15).read().decode("utf-8", errors="ignore").splitlines() if s.strip()]
         sayac = 0
         i = 0
