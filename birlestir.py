@@ -10,15 +10,15 @@ for url in urls:
     try:
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
         icerik = urllib.request.urlopen(req, timeout=15).read().decode("utf-8", errors="ignore")
-        satirlar = icerik.splitlines()
+        satirlar = [s.strip() for s in icerik.splitlines() if s.strip()]
         
         i = 0
         while i < len(satirlar):
-            satir = satirlar[i].strip()
-            if satir.startswith("#EXTINF"):
-                bilgi = satir
+            satir = satirlar[i]
+            if satir.startswith("#EXTINF") or satir.startswith("# EXTINF"):
+                bilgi = satir.replace("# EXTINF", "#EXTINF")
                 if i + 1 < len(satirlar):
-                    yayin_url = satirlar[i + 1].strip()
+                    yayin_url = satirlar[i + 1]
                     if yayin_url.startswith("http") and yayin_url not in gorulen_linkler:
                         gorulen_linkler.add(yayin_url)
                         cikti.append(bilgi)
