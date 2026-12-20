@@ -7,10 +7,10 @@ urls = [
 ]
 
 spor = [
-    "spor", "sport", "bein", "b**n", "tabii", "tabi", "exxen",
+    "spor", "sport", "bein", "b**n", "b n sport", "tabii", "tabi", "exxen",
     "smart", "tivibu", "eurosport", "cbc", "idman", "fb tv", "fbtv",
-    "nba", "nhl", "ufc", "tjk", "real madrid", "mac saati", "mac saati",
-    "sky sport", "bt sport", "eleven sport", "fox sport"
+    "nba", "nhl", "ufc", "tjk", "real madrid", "mac saati", "sky sport",
+    "bt sport", "eleven sport", "fox sport"
 ]
 
 haric = [
@@ -20,11 +20,12 @@ haric = [
     "cinema", "belgesel", "muzik", "cocuk", "dance", "slow", "akustik", "yerel",
     "cay", "manisa", "guneydogu", "kanal 32", "urfa", "kocaeli", "line tv",
     "metropol", "oncu", "kayseri", "tv 52", "tv52", "brt", "diyar", "dost",
-    "sercem", "thaqalayn", "al-zahra", "trt 1", "trt1", "atv", "tv8", "tv 8"
+    "sercem", "thaqalayn", "al-zahra", "trt 1", "trt1", "atv", "tv8", "tv 8",
+    "movie", "box office", "boxoffice", "gurme", " iz", "b n iz", "h&e", "sine tb", "disney", "tabii tv"
 ]
 
 def temizle(t):
-    for a, b in zip("|\u0131\u0130\u011f\u011e\u00fc\u00dc\u015f\u015e\u00f6\u00d6\u00e7\u00c7", "iigguussoocc"):
+    for a, b in zip("\u0131\u0130\u011f\u011e\u00fc\u00dc\u015f\u015e\u00f6\u00d6\u00e7\u00c7", "iigguussoocc"):
         t = t.replace(a, b)
     return t.lower()
 
@@ -69,4 +70,4 @@ for url, ozel_filtre in urls:
 with open("tek_liste.m3u", "w", encoding="utf-8") as f:
     f.write("\n".join(cikti))
 
-print(f"TOPLAM {len(gorulen)} NET 553 YOK SPOR KANALI KAYDEDILDI.")
+print(f"TOPLAM {len(gorulen)} SAF SPOR KANALI KAYDEDILDI.")

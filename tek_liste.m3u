@@ -130,6 +130,15 @@ http://mr4vl7nq2sh9tw5xp1zk3gj8b.medya.trt.com.tr/master_1080p.m3u8
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC-SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC-SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/streams3/bein-sports-1.m3u8
+#EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
+https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/streams2/stream_androstreamlivebiraz1.m3u8
+#EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Safari/605.1.15
+https://bc4livecdn1001.shop/601/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
+https://raw.githubusercontent.com/icebu12/turbo-guacamole/refs/heads/main/streams2/stream_androstreamlivebiraz1.m3u8
 #EXTINF:-1 tvg-id="a-spor-hd" tvg-name="A.SPOR HD" group-title="⚽ SPOR KANALLARI",A.SPOR HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/30.0 Chrome/143.0.0.0 Mobile Safari/537.36
 https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
@@ -195,11 +204,6 @@ https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-ipt
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 #EXTINF:-1 tvg-id="trt-spor-2" tvg-name="TRT Spor 2 Ⓖ" tvg-logo="https://i.imgur.com/ysKteM8.png" group-title="⚽ SPOR KANALLARI",TRT Spor 2 Ⓖ
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="si-ne-tb" tvg-name="SİNE TB" group-title="🎬 SİNEMA & DİZİ",SİNE TB
-#EXTVLCOPT:http-user-agent=raccoon.com/9.8 (Linux;Android 14) AndroidXMedia3/1.1.1
-https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
-#EXTINF:-1 tvg-id="DisneyJr.tr@SD" tvg-name="Disney Jr. (Turkiye) (1080p) [Geo-blocked]" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png" group-title="👶 ÇOCUK KANALLARI",Disney Jr. (Turkiye) (1080p) [Geo-blocked]
-https://saran-live.ercdn.net/disneyjunior/index.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1
 https://79.76.50.223/live/iOS/SiNETECH/34772.ts
 #EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1
@@ -242,8 +246,6 @@ https://79.76.50.223/live/iOS/SiNETECH/34790.ts
 https://79.76.50.223/live/iOS/SiNETECH/34791.ts
 #EXTINF:-1 tvg-id="beIN SPORTS MAX 2.tr" tvg-logo="https://79.76.50.223/HD2MAX.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS MAX 2
 https://79.76.50.223/live/iOS/SiNETECH/34792.ts
-#EXTINF:-1 tvg-id="tabii TV.tr" tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/45155.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii TV
-https://79.76.50.223/live/iOS/SiNETECH/35326.ts
 #EXTINF:-1 tvg-id="tabii spor.tr" tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43023.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii spor
 https://79.76.50.223/live/iOS/SiNETECH/35327.ts
 #EXTINF:-1 tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43005.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 1
@@ -276,6 +278,14 @@ https://79.76.50.223/live/iOS/SiNETECH/35231.ts
 https://79.76.50.223/live/iOS/SiNETECH/35200.ts
 #EXTINF:-1 tvg-id="TRT SPOR YILDIZ.tr" tvg-logo="https://www.giniko.com/logos/190x110/1036.png" group-title="SPOR",TRT Spor Yildiz
 https://79.76.50.223/live/iOS/SiNETECH/35201.ts
+#EXTINF:-1 group-title="??BEİNSPORTS DERBİ ÖZEL??"tvg-logo="https://i.hizliresim.com/l6muq8p.png" ,BEİN SPORTS 1
+http://nexusconnects.org:80/play/live.php?mac=00:1B:79:47:72:00&stream=988849&extension=ts&play_token=zYB5znYiYr
+#EXTINF:-1 group-title="??BEİNSPORTS DERBİ ÖZEL??"tvg-logo="https://i.hizliresim.com/l6muq8p.png" ,BEİN SPORTS 1
+http://nexusconnects.org:80/play/live.php?mac=00:1B:79:47:72:00&stream=988851&extension=ts&play_token=i9P5KZaJhe
+#EXTINF:-1 group-title="??BEİNSPORTS DERBİ ÖZEL??"tvg-logo="https://i.hizliresim.com/l6muq8p.png" ,BEİN SPORTS 1
+http://nexusconnects.org:80/play/live.php?mac=00:1B:79:47:72:00&stream=988867&extension=ts&play_token=a34h1OJXxe
+#EXTINF:-1 group-title="??BEİNSPORTS DERBİ ÖZEL??"tvg-logo="https://i.hizliresim.com/l6muq8p.png" ,BEİN SPORTS 1
+http://nexusconnects.org:80/play/live.php?mac=00:1B:79:47:72:00&stream=988881&extension=ts&play_token=oLqDJ5qOzw
 #EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="TR: beIN SPORTS 2 " tvg-logo="http://logo.multicms.info/logoslar/beinsports2.png" group-title="TR-SPOR",beIN SPORTS 2
 https://ladyboy.ardastream2.cfd//bein2/tracks-v1a1/mono.m3u8
 #EXTINF:-1,beIN SPORTS 1
@@ -330,20 +340,6 @@ http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/80
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/77
 #EXTINF:-1,beIN SPORTS MAX 2
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/78
-#EXTINF:-1,BeIN H&E
-http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/337662
-#EXTINF:-1,beIN Movies Premiere
-http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/225
-#EXTINF:-1,BEIN MOVIES PREMIER 2
-http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/234446
-#EXTINF:-1,beIN Movies Stars
-http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/224
-#EXTINF:-1,beIN Movies Turk
-http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/223
-#EXTINF:-1,BEIN GURME
-http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/271
-#EXTINF:-1,BEIN IZ
-http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/270
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="SPOR KANALI" ,BEIN SPORTS
 https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="SPOR KANALI" ,BEIN SPORTS 1
@@ -356,8 +352,6 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivebiraz1.m3u8
 https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="SPOR KANALI" ,BEIN SPORTS
 https://one.mariuannastluisborg.autos/hls/bs1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN IZ TV HD" tvg-logo="https://docdog.top/logo/countries/turkey/bein-iz-hd-tr.png" group-title="TR | GENERAL VIP",BEIN IZ TV
-http://31.43.191.125:8080/restream/restream/140859
 #EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 FHD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="TR | SPORT VIP",BEIN SPORTS 1
 http://31.43.191.125:8080/restream/restream/141360
 #EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 HD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="TR | SPORT VIP",BEIN SPORTS 1
@@ -376,36 +370,12 @@ http://31.43.191.125:8080/restream/restream/141365
 http://31.43.191.125:8080/restream/restream/141366
 #EXTINF:-1 tvg-id="" tvg-name="TR: BEIN CONNECT HD 1" tvg-logo="" group-title="TR | SPORT VIP",BEIN CONNECT 1
 http://31.43.191.125:8080/restream/restream/141352
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ TiviOne PLATFORM/TiviOne MOVIES PREMIERE.png" group-title=" TiviOne PLATFORM",BEINMOVIESPREMIERYEDEK
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471678&extension=ts&play_token=pCSHS8y6a9
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ TiviOne PLATFORM/TiviOne MOVIES PREMIERE.png" group-title=" TiviOne PLATFORM",BEIN MOVIES PREMIER 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471679&extension=ts&play_token=5Re2g5Y61Q
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ TiviOne PLATFORM/TiviOne MOVIES ACTION.png" group-title=" TiviOne PLATFORM",BEIN MOVIES TURK
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471677&extension=ts&play_token=wYvQ6VQYYA
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ TiviOne PLATFORM/TiviOne MOVIES STARS.png" group-title=" TiviOne PLATFORM",BEIN MOVIES STARS
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471680&extension=ts&play_token=mZ2ehyWIXk
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ TiviOne PLATFORM/TiviOne BOX OFFICE 1.png" group-title=" TiviOne PLATFORM",BEIN BOX OFFICE 1
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471698&extension=ts&play_token=ZzrLzmL66r
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ TiviOne PLATFORM/TiviOne BOX OFFICE 2.png" group-title=" TiviOne PLATFORM",BEIN BOX OFFICE 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471699&extension=ts&play_token=vtxTsTkH2o
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ TiviOne PLATFORM/TiviOne BOX OFFICE 3.png" group-title=" TiviOne PLATFORM",BEIN BOX OFFICE 3
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471700&extension=ts&play_token=i0YM1UnDab
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRTiviOneBOXOFFICE.png" group-title=" SINEMA YABANCI",BEIN BOX OFFICE 1
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197154&extension=ts&play_token=DhHmxaaEy1
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRTiviOneBOXOFFICE.png" group-title=" SINEMA YABANCI",BEIN BOX OFFICE 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197153&extension=ts&play_token=X6RnnsIbuZ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRTiviOneBOXOFFICE.png" group-title=" SINEMA YABANCI",BEIN BOX OFFICE 3
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197152&extension=ts&play_token=fkElbmWwon
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_MOVIES_Premiere.png" group-title=" SINEMA YABANCI",BEINMOVIESPREMIERYEDEK
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197143&extension=ts&play_token=TIWsWdf93Z
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_MOVIES_Premiere.png" group-title=" SINEMA YABANCI",BEIN MOVIES PREMIER 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197142&extension=ts&play_token=a2Cuv0JYUx
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ARABIA/TiviOneENTERTAINMENT/TiviOne-movies-183472.png" group-title=" SINEMA YABANCI",BEIN MOVIES TURK
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197155&extension=ts&play_token=bGp1orGGzP
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_gurme.png" group-title=" BELGESEL",BEIN GURME
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197426&extension=ts&play_token=z6b3kUSeDy
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_iZ_HD.png" group-title=" BELGESEL",BEIN IZ
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197425&extension=ts&play_token=ZLI7ilYODf
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_SERIES.png" group-title=" SINEMA YABANCI",BEİN SERİES 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197146&extension=ts&play_token=1rohPQEEBT
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_SERIES.png" group-title=" SINEMA YABANCI",BEİN SERİES 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197148&extension=ts&play_token=AZ1nfBwDC5
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_SERIES.png" group-title=" SINEMA YABANCI",BEİN SERİES 4
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197150&extension=ts&play_token=Qyg7xZtKPS
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN 4K" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports.png" group-title="ᴛʀ • b**N SPORTS +",BEIN
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/1105762?output=ts
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN SPORT 1 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports1.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 1
@@ -470,23 +440,3 @@ http://solution01.com:8080/27TakDayi/AnhF84xD7C/145828?output=ts
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/581423?output=ts
 #EXTINF:-1 tvg-id="" tvg-name="b**N SPORTS 5 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports5.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 5
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/265531?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="b**N IZ FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beiniz.png" group-title="ᴛʀ • BELGESEL",B N IZ
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/676689?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="b**N IZ HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beiniz.png" group-title="ᴛʀ • BELGESEL",B N IZ
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/676688?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="b**N GURME FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beingurme.png" group-title="ᴛʀ • BELGESEL",B N GURME
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/676687?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="b**N GURME HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beingurme.png" group-title="ᴛʀ • BELGESEL",B N GURME
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/676686?output=ts
-#EXTINF:-1 tvg-id="beinboxoffice1.tr" tvg-name="b**N BOX OFFICE 1 FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/Bein.box.office.1.eno.png" group-title="ᴛʀ • D-SMART&BEIN SINEMA",B N BOX OFFICE 1
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/571859?output=ts
-#EXTINF:-1 tvg-id="beinboxoffice1.tr" tvg-name="b**N BOX OFFICE 1 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/Bein.box.office.1.eno.png" group-title="ᴛʀ • D-SMART&BEIN SINEMA",B N BOX OFFICE 1
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/571858?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="b**N BOX OFFICE 2 FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/Bein.box.office.2.eno.png" group-title="ᴛʀ • D-SMART&BEIN SINEMA",B N BOX OFFICE 2
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/571857?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="b**N BOX OFFICE 2 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/Bein.box.office.2.eno.png" group-title="ᴛʀ • D-SMART&BEIN SINEMA",B N BOX OFFICE 2
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/571856?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="b**N BOX OFFICE 3 FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/Bein.box.office.3.eno.png" group-title="ᴛʀ • D-SMART&BEIN SINEMA",B N BOX OFFICE 3
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/571855?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="b**N BOX OFFICE 3 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/Bein.box.office.3.eno.png" group-title="ᴛʀ • D-SMART&BEIN SINEMA",B N BOX OFFICE 3
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/571854?output=ts
