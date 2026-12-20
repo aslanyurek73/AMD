@@ -6,7 +6,14 @@ urls = [
     ("https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Canli/main/tr.m3u", "bein")
 ]
 
-cikti = ["#EXTM3U"]
+haric_kelimeler = [
+    "haber", "ekonomi", "ntv", "cnn", "halk tv", "halktv",
+    "sozzu", "sözcü", "tele 1", "tele1", "tgrt", "tv100",
+    "tv 100", "ulke", "ülke", "bloomberg", "cnbc", "a para",
+    "apara", "ekoturk", "ekotürk", "tbmm", "meclis", "tvnet", "krt", "24 tv", "24tv"
+]
+
+cikti = ["#EXMT3U"]
 gorulen_linkler = set()
 
 for url, filtre in urls:
@@ -27,8 +34,10 @@ for url, filtre in urls:
                     j += 1
                 if j < len(satirlar) and satirlar[j].startswith("http"):
                     yayin_url = satirlar[j]
-                    uygun = (filtre is None) or (filtre.index() in bilgi.lower() or filtre.lower() in yayin_url.lower())
-                    if uygun and yayin_url not in gorulen_linkler:
+                    bilgi_k = bilgi.lower()
+                    haric_mi = any(k in bilgi_k for k in haric_kelimeler)
+                    uygun = (filtre is None) or (filtre.lower() in bilgi_k or filtre.lower() in yayin_url.lower())
+                    if uygun and not haric_mi and yayin_url not in gorulen_linkler:
                         gorulen_linkler.add(yayin_url)
                         cikti.append(bilgi)
                         cikti.extend(ekstra)
