@@ -57,11 +57,11 @@ for url, etiket in urls:
                 else:
                     i = j - 1
             i += 1
-        print(f"Basarili: {url} ({eklenem} spor kanali)")
+        print(f"Basarili: {url} ({eklenem} spor kanal)")
     except Exception as e:
         print(f"Hata ({url}): {e}")
 
 with open("tek_liste.m3u", "w", encoding="utf-8") as f:
     f.write("\n".join(cikti))
 
-print(f"Toplam {len(gorulen_linkler)} benzorsiz spor kanali tek_liste.m3u dosyasina kaydedildi.")
+print(f"Toplam {len(gorulen_linkler)} benzersiz spor kanali tek_liste.m3u dosyasina kaydedildi.")
