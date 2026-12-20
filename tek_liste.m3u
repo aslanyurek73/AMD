@@ -75,8 +75,6 @@ https://vL2nQ8sH4tW1mR7xP5zK9gJ3y.medya.trt.com.tr/master.m3u8
 https://nW5mR1vL9xP4zK2sH7tQ3gJ6b.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TabiiSpor.tr" tvg-name="Tabii Spor HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" tvg-backup="https://kL9mR2vXw7nQ5pY1sH4tJ3gB6.medya.trt.com.tr/master.m3u8" group-title="⚽ SPOR KANALLARI",Tabii Spor HD
 https://kL9mR2vXw7nQ5pY1sH4tJ3gB6.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TayTV.tr" tvg-name="Tay TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/taytv.png" group-title="⚽ SPOR KANALLARI",Tay TV HD
-https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8
 #EXTINF:-1 tvg-id="TivibuSpor1.tr" tvg-name="Tivibu Spor 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png" group-title="⚽ SPOR KANALLARI",Tivibu Spor 1 HD
 https://andro.evrenesoglu101.click/checklist/androstreamlivets1.m3u8
 #EXTINF:-1 tvg-id="TivibuSpor2.tr" tvg-name="Tivibu Spor 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tivibuspor.png" group-title="⚽ SPOR KANALLARI",Tivibu Spor 2 HD
@@ -516,12 +514,6 @@ http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=1101826&extensi
 http://mns4k.xyz:8080/play/live.php?mac=00:1B:79:22:07:52&stream=1101824&extension=ts
 #EXTINF:0 tvg-logo="https://i.postimg.cc/ydZTXKGs/In-Shot-20251010-212140721.png" group-title="⚽ SPOR KANALLARI",TRSPOR TV
 http://162.55.99.99/gzcspor/gzcspor/playlist.m3u8
-#EXTINF:-1 tvg-id="Tennis Tv" tvg-name="Tennis Tv" group-title="⚽ SPOR KANALLARI" tvg-logo="https://s.yimg.com/ny/api/res/1.2/aBB1uYYMTwMPmRYlydIIyg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTQ0MDtoPTMzMDtjZj13ZWJw/https://s.yimg.com/uu/api/res/1.2/qkxu7T4kMlxd7w_R8cDIBA--~B/aD01MTU7dz02ODU7YXBwaWQ9eXRhY2h5b24-/https://s.yimg.com/os/creatr-uploaded-images/2025-09/5dd4cf50-9242-11f0-b5ed-e235fcb224a2",Tennis Tv
-https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 tvg-id="Bilardo Tv" tvg-name="Bilardo Tv" group-title="⚽ SPOR KANALLARI" tvg-logo="https://www.freelivesports.tv/wp-content/uploads/2021/07/billiard-logo-sml.png",Bilardo Tv
-https://bbb-billi-amagi.otteravision.com/bbb/billi/billi.m3u8
-#EXTINF:-1 tvg-id="Tay Tv" tvg-name="Tay Tv" group-title="⚽ SPOR KANALLARI" ,Tay Tv
-https://tjktv-live.tjk.org/taytv/taytv.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/1dOGS5D_iA4Z.png" group-title="⚽ SPOR KANALLARI",Yarıştayız Tv
 https://tjktv-live.tjk.org/tjktv_1080p.m3u8
 #EXTINF:-1 tvg-id="Eurosport1" tvg-name="Eurosport 1" group-title="⚽ SPOR KANALLARI" tvg-logo="https://upload.wikimedia.org/wikipedia/de/thumb/c/cd/Logo_Eurosport.svg/250px-Logo_Eurosport.svg.png",Eurosport 1
@@ -642,8 +634,6 @@ https://vavoo.to/vavoo-iptv/play/983351517f13c4cf69d55
 https://vavoo.to/vavoo-iptv/play/377448130774f3954f3a5b
 #EXTINF:-1 group-title="⚽ SPOR KANALLARI",LG 713 MORE THAN SPORTS TV .c
 https://vavoo.to/vavoo-iptv/play/2609943336e69ad8caf630
-#EXTINF:-1 group-title="⚽ SPOR KANALLARI",LG 716 TENNIS CHANNEL DEUTSCHLAND .c
-https://vavoo.to/vavoo-iptv/play/14044452240ae6dc0d8d52
 #EXTINF:-1 group-title="⚽ SPOR KANALLARI",MAGENTA SPORT 1 .c
 https://vavoo.to/vavoo-iptv/play/3432695221f8e5de131638
 #EXTINF:-1 group-title="⚽ SPOR KANALLARI",MAGENTA SPORT 1 .s
@@ -818,10 +808,6 @@ https://vavoo.to/vavoo-iptv/play/3312770423f50264f7ec04
 https://vavoo.to/vavoo-iptv/play/2880841633441bec5c5637
 #EXTINF:-1 group-title="⚽ SPOR KANALLARI",S. SPORT PREMIER LEAGUE HD .b
 https://vavoo.to/vavoo-iptv/play/2779841779cc479f8691b8
-#EXTINF:-1 group-title="⚽ SPOR KANALLARI",S. SPORT TENNIS FHD .b
-https://vavoo.to/vavoo-iptv/play/3297284674c5cd19502a24
-#EXTINF:-1 group-title="⚽ SPOR KANALLARI",S. SPORT TENNIS HD .b
-https://vavoo.to/vavoo-iptv/play/7289585017501decc9ccb
 #EXTINF:-1 group-title="⚽ SPOR KANALLARI",S. SPORT TOP EVENT FHD .b
 https://vavoo.to/vavoo-iptv/play/112128314f33b3baef6ad
 #EXTINF:-1 group-title="⚽ SPOR KANALLARI",S. SPORT TOP EVENT HD .b
@@ -922,12 +908,6 @@ https://vavoo.to/vavoo-iptv/play/221390283794a927a8264e
 https://vavoo.to/vavoo-iptv/play/1922768904de41a23ad006
 #EXTINF:-1 group-title="⚽ SPOR KANALLARI",SKY SPORT PREMIER LEAGUE [] .c
 https://vavoo.to/vavoo-iptv/play/2630403198771ace3a18e1
-#EXTINF:-1 group-title="⚽ SPOR KANALLARI",SKY SPORT TENNIS .c
-https://vavoo.to/vavoo-iptv/play/226973512188ede053f7c2
-#EXTINF:-1 group-title="⚽ SPOR KANALLARI",SKY SPORT TENNIS [] .c
-https://vavoo.to/vavoo-iptv/play/8474436979a21fa223a4f
-#EXTINF:-1 group-title="⚽ SPOR KANALLARI",SKY SPORT TENNIS [LIVE DURING EVENTS ONLY] .s
-https://vavoo.to/vavoo-iptv/play/49755114794a615615475
 #EXTINF:-1 group-title="⚽ SPOR KANALLARI",SKY SPORT TOP EVENT .c
 https://vavoo.to/vavoo-iptv/play/3259673333d1927f8d89a8
 #EXTINF:-1 group-title="⚽ SPOR KANALLARI",SKY SPORT TOP EVENT [] .c
