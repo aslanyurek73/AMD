@@ -360,14 +360,8 @@ https://trn03.tulix.tv/gt-lig-tv3/index.m3u8?token=1198eb95749d88de6adb16ec0e74f
 https://one.mariuannastluisborg.autos/hls/bs1/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 HD*" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="⚽ SPOR KANALLARI",BEIN SPORTS 1
 http://31.43.191.125:8080/restream/restream/141359
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 FHD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="⚽ SPOR KANALLARI",BEIN SPORTS 1
-http://31.43.191.125:8080/restream/restream/141360
 #EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 HD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="⚽ SPOR KANALLARI",BEIN SPORTS 1
 http://31.43.191.125:8080/restream/restream/141361
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 SD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="⚽ SPOR KANALLARI",BEIN SPORTS 1
-http://31.43.191.125:8080/restream/restream/141357
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 2 FHD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports2.png" group-title="⚽ SPOR KANALLARI",BEIN SPORTS 2
-http://31.43.191.125:8080/restream/restream/141362
 #EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 2 HD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports2.png" group-title="⚽ SPOR KANALLARI",BEIN SPORTS 2
 http://31.43.191.125:8080/restream/restream/141363
 #EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 3 FHD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports3.png" group-title="⚽ SPOR KANALLARI",BEIN SPORTS 3
@@ -378,8 +372,6 @@ http://31.43.191.125:8080/restream/restream/141365
 http://31.43.191.125:8080/restream/restream/141366
 #EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 4 HD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports4.png" group-title="⚽ SPOR KANALLARI",BEIN SPORTS 4
 http://31.43.191.125:8080/restream/restream/141367
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN CONNECT HD 1" tvg-logo="" group-title="⚽ SPOR KANALLARI",BEIN CONNECT 1
-http://31.43.191.125:8080/restream/restream/141352
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN 4K" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports.png" group-title="⚽ SPOR KANALLARI",BEIN
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/1105762?output=ts
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN SPORT 1 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports1.png" group-title="⚽ SPOR KANALLARI",BEIN SPORT 1
